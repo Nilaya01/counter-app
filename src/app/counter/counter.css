@@ -1,0 +1,13 @@
+.box {
+  text-align: center;
+  margin-top: 80px;
+}
+
+h2 {
+  font-size: 50px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+}
